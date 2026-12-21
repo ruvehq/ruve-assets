@@ -12,7 +12,7 @@ mark = (root / "mark.svg").read_text().split(">", 1)[1].split("</svg>")[0]
 for mode in ("light", "dark"):
     ink = colors["charcoal" if mode == "light" else "cream"]
     path = mark if mode == "light" else mark.replace(colors["terracotta"].lower(), ink)
-    for shape, view, text in (("square", "-23 -14 96 96", ""),
+    for shape, view, text in (("square", "-18 -14 96 96", ""),
                               ("horizontal", "-8 -8 238 84", letters)):
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{view}" fill="{ink}">\n'
                f'  <title>Ruve</title>\n  {path}\n{text}</svg>\n')
