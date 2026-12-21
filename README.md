@@ -1,7 +1,7 @@
 # Ruve design tokens
 
 The six brand colors and three font stacks follow the Ruve website.
-The approved wide pixel r is tokens/mark.svg. Fonts are family stacks only.
+The approved stepped pixel r is tokens/mark.svg. Fonts are family stacks only.
 Bundle licensed fonts locally or allow fallbacks.
 
 ## Release
@@ -31,12 +31,12 @@ and depends on code review to authenticate upgrades.
    The check requires 4.5:1 for these text pairs and 3:1 for focus.
    Check new combinations independently, including dark themes.
 
-## Wide pixel r · 1.2.0
+## Stepped pixel r · 1.3.0
 
 Use tokens/mark.svg unchanged for the original transparent terracotta mark.
-It is the approved 60 × 68 export from the Ruve pixel identity reference.
+It is the approved 12 × 12 export from the Ruve pixel identity reference.
 Keep its aspect ratio and the stepped shoulder. Use the light exports on
-light backgrounds and the cream reverse on dark backgrounds. Square files
+light backgrounds and the orange mark on dark backgrounds. Square files
 add clear space without adding a tile. Horizontal files retain the Ruve
 wordmark in Space Grotesk 700 (outlines from @fontsource-variable/space-grotesk
 5.3.1, SIL OFL 1.1) with the website tracking. No font installation is needed.
