@@ -1,12 +1,12 @@
 # Ruve design tokens
 
 The six brand colors and three font stacks follow the Ruve website.
-The original ribbon is tokens/mark.svg. Fonts are family stacks only.
+The approved original pixel r is tokens/mark.svg. Fonts are family stacks only.
 Bundle licensed fonts locally or allow fallbacks.
 
 ## Release
 
-The sole editable definition is tokens/tokens.json. Increment major for
+The editable palette and type definition is tokens/tokens.json. Increment major for
 removed or renamed variables, minor for new roles and patch for corrections.
 Run python3 -B generate.py then python3 tokens/check.py with Python 3.9+.
 Review the release.lock version and SHA-256 hashes (JSON, CSS, SVG in order).
@@ -30,3 +30,18 @@ and depends on code review to authenticate upgrades.
    Status shades are accessibility additions outside the six brand colors.
    The check requires 4.5:1 for these text pairs and 3:1 for focus.
    Check new combinations independently, including dark themes.
+
+## Pixel r · 1.1.0
+
+Use tokens/mark.svg unchanged for the original transparent terracotta mark.
+It is the approved 50 × 68 export from the Ruve pixel identity reference.
+Keep its aspect ratio and the stepped shoulder. Use the light exports on
+light backgrounds and the cream reverse on dark backgrounds. Square files
+add clear space without adding a tile. Horizontal files retain the Ruve
+wordmark in Space Grotesk 700 (outlines from @fontsource-variable/space-grotesk
+5.3.1, SIL OFL 1.1) with the website tracking. No font installation is needed.
+
+Run python3 -B generate.py to refresh SVGs from the original and wordmark.paths.
+Render each SVG on transparency at 960 × 960 or 1428 × 504 for horizontal
+lockups. Review all variants, then refresh with sha256sum exports/* > exports.sha256.
+Check with sha256sum -c exports.sha256. Product snapshots still use only tokens/.
