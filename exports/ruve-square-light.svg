@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="1.5 1.5 10 10" fill="#1F1F1F">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 9 1080 1080" fill="#1F1F1F">
   <title>Ruve</title>
-  <g shape-rendering="crispEdges" transform="translate(0)"><path fill="#C4542D" d="M3,3 H5 V5 H6 V4 H7 V3 H10 V5 H7 V6 H6 V7 H5 V10 H3 Z"/></g>
+  <g transform="translate(0)"><path fill="#C4542D" d="M367 224L487 145L602 216L481 290Z
+    M495 300L613 224L725 292L607 365Z
+    M621 374L736 300L849 365L732 440Z
+    M355 236L476 307V454L355 383Z
+    M355 402L476 473V623L355 552Z
+    M355 571L476 642V790L355 719Z
+    M355 737L476 808V953L355 882Z
+    M487 310L729 451V600L607 532V877L487 953Z
+    M740 448L859 374V522L740 599Z"/></g>
 </svg>
