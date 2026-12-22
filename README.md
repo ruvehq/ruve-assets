@@ -1,6 +1,6 @@
 # Ruve design tokens
 
-The six brand colors and three font stacks follow the Ruve website.
+The three brand colors and three font stacks follow the Ruve website.
 The approved isometric block r is tokens/mark.svg. Fonts are family stacks only.
 Bundle licensed fonts locally or allow fallbacks.
 
@@ -27,15 +27,15 @@ and depends on code review to authenticate upgrades.
 4. Use text on background or surface, on-primary on primary, and focus on
    light surfaces with a contrasting offset. Accent and detail are decorative.
    Use success, warning, error and info on light surfaces with visible labels.
-   Status shades are accessibility additions outside the six brand colors.
+   Status shades are accessibility additions outside the three brand colors.
    The check requires 4.5:1 for these text pairs and 3:1 for focus.
    Check new combinations independently, including dark themes.
 
-## Isometric block r · 1.4.1
+## Isometric block r · 2.0.0
 
-Use tokens/mark.svg unchanged for the original transparent terracotta mark.
+Use tokens/mark.svg unchanged for the original transparent garnet mark.
 Nine flat facets follow the supplied block r reference with transparent seams.
-Keep the mark terracotta (#C4542D) on every surface. Orange is a UI accent.
+Keep the mark garnet (#A73C48) on every surface. Use parchment lettering on dark umber and on garnet.
 Only the wordmark changes for contrast. Transparent square files
 add clear space without adding a tile. Horizontal files retain the Ruve
 wordmark in Space Grotesk 700 (outlines from @fontsource-variable/space-grotesk
@@ -45,3 +45,4 @@ Run python3 -B generate.py to refresh SVGs from the original and wordmark.paths.
 Render each SVG on transparency at 960 × 960 or 1428 × 504 for horizontal
 lockups. Review all variants, then refresh with sha256sum exports/* > exports.sha256.
 Check with sha256sum -c exports.sha256. Product snapshots still use only tokens/.
+The identity palette is Garnet #A73C48, Parchment #F4F0E8 and Dark Umber #272421. Neutral steps mix the latter two for hierarchy. Preserve all three font stacks.

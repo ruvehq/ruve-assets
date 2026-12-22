@@ -4,7 +4,7 @@ from pathlib import Path
 
 root = Path(__file__).parent
 source = ET.parse(root / "tokens/mark.svg").find("{*}path")
-assert source.get("fill") == "#C4542D"
+assert source.get("fill") == "#A73C48"
 for shape in ("square", "horizontal"):
     for mode in ("light", "dark"):
         svg = ET.parse(root / f"exports/ruve-{shape}-{mode}.svg")
