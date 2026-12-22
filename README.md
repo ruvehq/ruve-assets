@@ -31,12 +31,12 @@ and depends on code review to authenticate upgrades.
    The check requires 4.5:1 for these text pairs and 3:1 for focus.
    Check new combinations independently, including dark themes.
 
-## Isometric block r · 1.4.0
+## Isometric block r · 1.4.1
 
 Use tokens/mark.svg unchanged for the original transparent terracotta mark.
 Nine flat facets follow the supplied block r reference with transparent seams.
-Keep its aspect ratio and the continuous front face. Use the light exports on
-light backgrounds and the orange mark on dark backgrounds. Square files
+Keep the mark terracotta (#C4542D) on every surface. Orange is a UI accent.
+Only the wordmark changes for contrast. Transparent square files
 add clear space without adding a tile. Horizontal files retain the Ruve
 wordmark in Space Grotesk 700 (outlines from @fontsource-variable/space-grotesk
 5.3.1, SIL OFL 1.1) with the website tracking. No font installation is needed.
